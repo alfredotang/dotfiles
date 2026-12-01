@@ -87,6 +87,9 @@ unified_sidebar = true  # merge the note list into the sidebar tree
 interface_font = ""  # app chrome font; empty = system default
 text_font = ""  # editor + preview font; empty = system default
 mono_font = ""  # code / monospace font; empty = system default
+color_headings = false  # give each heading level its own theme color, in the editor and Preview
+indent_sections = false  # indent each heading and everything under it by its level, like the outline
+section_indent_width = 3  # spaces each indent_sections level moves in, from 1 through 8
 
 [view]
 atlas_enabled = true  # the Atlas map view of the vault (sidebar row, command, Space g); on by default
@@ -392,6 +395,7 @@ usage_count = true  # send an anonymous count when ZenNotes installs or updates:
 # "task.toggle-checkbox" = ""  # Editor: Toggle Checkbox
 # "task.repeat" = ""  # Editor: Repeat Task…
 # "task.remind" = ""  # Editor: Remind Task…
+# "task.plan" = ""  # Editor: Plan Task…
 # "editor.reflow-paragraph" = ""  # Editor: Reflow Paragraph
 # "database.create-record-pages" = ""  # Database: Create Pages for All Records
 # "database.columns" = ""  # Database: Choose Database Columns
@@ -445,6 +449,8 @@ usage_count = true  # send an anonymous count when ZenNotes installs or updates:
 # "view.group-by-kind" = ""  # View: Toggle Grouping Notes by Kind
 # "view.focus-mode" = ""  # View: Toggle Zen Mode
 # "view.dark-sidebar" = ""  # View: Toggle Dark Sidebar
+# "view.heading-colors" = ""  # View: Toggle Heading Colors
+# "view.indent-sections" = ""  # View: Toggle Section Indent
 # "view.status-bar" = ""  # View: Toggle Status Bar
 # "view.line-numbers.off" = ""  # View: Line Numbers: Off
 # "view.line-numbers.absolute" = ""  # View: Line Numbers: Absolute
@@ -538,6 +544,12 @@ usage_count = true  # send an anonymous count when ZenNotes installs or updates:
 # Enabled CSS overrides. List the filenames you want active.
 # Example: "focus.css" = "on"
 [overrides]
+
+# A color and font per heading level, from Settings → Typography → Headings.
+# Keys h1.color … h6.color take red, yellow, green, teal, blue, purple, accent or gray
+# (the theme's own shades) or a hex color; h1.font … h6.font take a font family.
+# Example: "h1.color" = "red"
+[heading_styles]
 
 # Visual color tweaks from Settings → Appearance (token slug = color).
 # Example: "accent" = "#ff3b30"
