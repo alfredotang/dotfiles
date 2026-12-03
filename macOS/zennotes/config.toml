@@ -520,6 +520,7 @@ usage_count = true  # send an anonymous count when ZenNotes installs or updates:
 # "cli.install" = ""  # CLI: Install Command-Line Tool (zn)
 # "cli.uninstall" = ""  # CLI: Uninstall Command-Line Tool (zn)
 # "cli.openSettings" = ""  # CLI: Open CLI Settings
+# "connectors.openSettings" = ""  # App: Open Connectors Settings
 # "workflow.tutorial" = ""  # Workflow: Start Workflows Tutorial
 # "workflow.runPicker" = ""  # Workflow: Run Workflow…
 
