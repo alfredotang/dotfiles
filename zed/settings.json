@@ -100,11 +100,6 @@
     "source.fixAll.eslint": true,
   },
   "format_on_save": "on",
-  "icon_theme": {
-    "mode": "light",
-    "light": "Material Icon Theme",
-    "dark": "Material Icon Theme",
-  },
   "project_panel": {
     "folder_indicator": "icon",
     "indent_guides": {
@@ -136,7 +131,7 @@
   "ui_font_family": "JetBrains Mono",
   "theme": {
     "mode": "dark",
-    "light": "One Light",
+    "light": "Ayu Light",
     "dark": "Ayu Dark",
   },
   "languages": {
