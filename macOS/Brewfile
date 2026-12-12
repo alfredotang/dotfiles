@@ -50,7 +50,7 @@ cask "bitwarden"
 cask "keyboardcleantool"
 cask "bruno"
 cask "zennotes/tap/zennotes"
-cask "herdr-app"
+cask "tailscale-app"
 cask "noahelhadedy/tap/double-shot"
 mas "LINE", id: 539883307
 mas "Slack", id: 803453959
