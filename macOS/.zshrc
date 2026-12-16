@@ -114,7 +114,6 @@ alias egit="main_edit ~/.gitconfig"
 alias evim="main_edit ~/.config/nvim"
 alias ehost="main_edit /etc/hosts"
 alias ls="lsd"
-alias cpn="echo '~/Documents/zen-notes' | pbcopy"
 
 
 # zed
