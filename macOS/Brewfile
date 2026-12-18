@@ -49,9 +49,9 @@ cask "monitorcontrol"
 cask "bitwarden"
 cask "keyboardcleantool"
 cask "bruno"
-cask "zennotes/tap/zennotes"
 cask "tailscale-app"
 cask "noahelhadedy/tap/double-shot"
+cask "obsidian"
 mas "LINE", id: 539883307
 mas "Slack", id: 803453959
 mas "Amphetamine", id: 937984704
