@@ -7,10 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "restore_on_startup": "launchpad",
   "icon_theme": {
     "mode": "dark",
     "light": "Zed (Default)",
-    "dark": "Zed (Default)"
+    "dark": "Zed (Default)",
   },
   "proxy": "",
   "cli_default_open_behavior": "new_window",
@@ -83,7 +84,9 @@
     "collapse_untracked_diff": false,
   },
   "toolbar": {
-    "breadcrumbs": true,
+    "selections_menu": true,
+    "quick_actions": false,
+    "breadcrumbs": false,
   },
   "scrollbar": {
     "axes": {
@@ -131,8 +134,8 @@
     "toggle_relative_line_numbers": false,
     "use_system_clipboard": "always",
   },
-  "ui_font_size": 14,
-  "buffer_font_size": 14.0,
+  "ui_font_size": 16,
+  "buffer_font_size": 16.0,
   "ui_font_family": "JetBrains Mono",
   "theme": {
     "mode": "dark",
